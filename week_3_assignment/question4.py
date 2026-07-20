@@ -20,7 +20,7 @@ for password in passwords:
     missing = []
 
     if len(password) < 8:
-        missing.append("at least 8 characters")
+        missing.append("an least 8 characters")
     if has_upper == False:
         missing.append("an uppercase letter")
     if has_lower == False:
